@@ -1,0 +1,10 @@
+
+system.cpu stm32f105rb
+
+SYStem.JC 5mhz
+
+system.option enreset on
+system.option trst on
+system.option resbreak on
+
+system.mode up

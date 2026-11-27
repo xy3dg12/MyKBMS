@@ -1,0 +1,18 @@
+
+system.cpu nrf52840qi
+
+SYStem.JC 1mhz
+
+system.option enreset  off
+system.option trst     off
+system.option resbreak off
+SYStem.Option.IMASKASM ON 
+SYStem.Option.IMASKHLL ON 
+
+Break.METHOD Program Onchip 
+
+TrOnchip.Set CORERESET OFF 
+
+system.mode down
+
+system.mode up

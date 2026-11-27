@@ -1,0 +1,22 @@
+# Microsoft Developer Studio Generated Dependency File, included by SwUpdate.mak
+
+.\StdAfx.cpp : \
+	".\StdAfx.h"\
+	
+
+.\SwUpdate.cpp : \
+	".\StdAfx.h"\
+	".\SwUpdate.h"\
+	".\SwUpdateDlg.h"\
+	
+
+.\SwUpdate.rc : \
+	".\res\SwUpdate.ico"\
+	".\res\SwUpdate.rc2"\
+	
+
+.\SwUpdateDlg.cpp : \
+	".\StdAfx.h"\
+	".\SwUpdate.h"\
+	".\SwUpdateDlg.h"\
+	

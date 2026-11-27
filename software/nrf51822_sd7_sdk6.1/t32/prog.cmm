@@ -1,0 +1,126 @@
+;
+; Example Script for programming of ST STM32 internal flash
+;
+; List of STM32 derivatives and their configuration:
+;
+; CPU-Type      Flash size   SRAM size
+;                 (kByte)     (kByte)
+; -------------------------------------
+; STM32F101C6       32.          6.
+; STM32F101C8       64.         10.
+; STM32F101CB      128.         16.
+; STM32F101R6       32.          6.
+; STM32F101R8       64.         10.
+; STM32F101RB      128.         16.
+; STM32F101RC      256.         32.
+; STM32F101RD      384.         48.
+; STM32F101RE      512.         48.
+; STM32F101T6       32.          6.
+; STM32F101T8       64.         10.
+; STM32F101V8       64.         10.
+; STM32F101VB      128.         16.
+; STM32F101VC      256.         32.
+; STM32F101VD      384.         48.
+; STM32F101VE      512.         48.
+; STM32F101ZC      256.         32.
+; STM32F101ZD      384.         48.
+; STM32F101ZE      512.         48.
+; STM32F103C6       32.         10.
+; STM32F103C8       64.         20.
+; STM32F103CB      128.         20.
+; STM32F103R6       32.         10.
+; STM32F103R8       64.         20.
+; STM32F103RB      128.         20.
+; STM32F103RC      256.         48.
+; STM32F103RD      284.         64.
+; STM32F103RE      512.         64.
+; STM32F103T6       32.         10.
+; STM32F103T8       64.         20.
+; STM32F103V8       64.         20.
+; STM32F103VB      128.         20.
+; STM32F103VC      256.         48.
+; STM32F103VD      384.         64.
+; STM32F103VE      512.         64.
+; STM32F103ZC      256.         48.
+; STM32F103ZD      384.         64.
+; STM32F103ZE      512.         64.
+;
+; Flash base address is 0x08000000
+; SRAM base address is  0x20000000
+;
+; wrd - 17.07.2007
+;
+
+;========================================================================
+; Setup the configuration information out of the table above.
+;
+; Example for STM32F103RB
+
+&flashsize=256.
+&ramsize=64.
+
+;========================================================================
+; CPU setup
+
+do bsc.cmm
+
+;========================================================================
+; Flash declaration
+
+FLASH.RESet
+
+if &flashsize>=256.
+(
+  FLASH.Create 1. 0x08000000++((0x400*&flashsize)-0x01) 0x800 TARGET Word
+)
+else
+(
+  FLASH.Create 1. 0x08000000++((0x400*&flashsize)-0x01) 0x400 TARGET Word
+)
+
+if &ramsize>=6.
+(
+  FLASH.TARGET 0x20000000 0x20000c00 0x800 ~~/demo/arm/flash/word/stm32.bin
+)
+else
+(
+  dialog.OK "Not enough memory for flash algorithm."
+  enddo
+)
+
+;========================================================================
+; Flash programming example
+;
+;DIALOG.YESNO "Program flash memory?"
+;ENTRY &progflash
+
+  ; Activate flash driver
+  FLASH.ReProgram ALL
+
+  ; Setup erased flash values
+  Data.Set 0x08000000++((0x400*&flashsize)-0x01) %Long 0xffffffff
+
+  ; Download a file
+  ;Data.LOAD.auto ../debug/demo.axf
+  data.load.b ../debug/demo.bin 0x08000000
+
+  ; Erase and program modified sectors
+  FLASH.ReProgram OFF
+
+
+&RESET_sp
+&RESET_pc
+
+data.load.auto  ..\debug\demo.axf /cp
+
+&RESET_sp=data.long(d:0x08000000)
+&RESET_pc=data.long(d:0x08000004)
+
+r.s r13 &RESET_sp
+r.s pc  &RESET_pc
+
+go main
+wait 1.s
+
+ENDDO
+

@@ -1,0 +1,12 @@
+"Bill of Material for "
+"On 2023/4/13 at 14:31:15"
+
+"Comment","Pattern","Quantity","Components"
+
+"","SIP-2","5","P1, P2, P4, P5, P6","连接器"
+"2K","0402_RESC1005X30N","6","R1, R2, R3, R4, R5, R6","贴片电阻，默认 无功率要求，默认精度5%"
+"4.7uF","0603_CAPC1608X80NL","6","C1, C2, C3, C4, C5, C6","贴片电容，默认无耐压要求，默认精度10%，默认X7R"
+"GREEN","0603_LEDC1608X40NL","3","D1, D2, D3","单色LED"
+"PartNumber?","SIP-4","1","P3","连接器"
+"PartNumber?","USB-C167321","3","J1, J2, J3","USB-TYPEC"
+"TP4056-42-SOP8-PP","SO-8_SOIC127P620X175-9L","3","U1, U2, U3","线性锂离子充电"

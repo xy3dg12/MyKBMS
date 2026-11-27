@@ -1,0 +1,10 @@
+
+system.cpu nrf51822
+
+SYStem.JC 5mhz
+
+system.option enreset on
+system.option trst on
+system.option resbreak on
+
+system.mode up

@@ -1,0 +1,16 @@
+
+do bsc.cmm
+
+local &RESET_sp
+local &RESET_pc
+
+data.load.auto  ..\debug\mykbms_usbboot.axf /nocode /cp 
+data.load.auto  ..\debug\mykbms_usb.axf     /nocode /cp /noclear
+
+&RESET_sp=data.long(d:0x08000000)
+&RESET_pc=data.long(d:0x08000004)
+
+r.s r13 &RESET_sp
+r.s pc  &RESET_pc
+
+go main

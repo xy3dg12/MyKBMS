@@ -1,0 +1,14 @@
+ menu.rp
+ (
+  add
+  toolbar
+  (
+   separator
+   toolitem "Reset" "Reset" "do bsc.cmm"
+   toolitem "Load"  "Load"  "do load.cmm"
+   toolitem "Prog"  "Prog"  "do stm32f10x.cmm"
+  )
+ )
+
+symbol.reset
+symbol.spath + ..\app

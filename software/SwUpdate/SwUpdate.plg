@@ -1,0 +1,43 @@
+<html>
+<body>
+<pre>
+<h1>Build Log</h1>
+<h3>
+--------------------Configuration: SwUpdate - Win32 Debug--------------------
+</h3>
+<h3>Command Lines</h3>
+Creating temporary file "C:\Users\jkl\AppData\Local\Temp\RSPB3B9.tmp" with contents
+[
+/nologo /MTd /W3 /Gm /GX /ZI /Od /D "WIN32" /D "_DEBUG" /D "_WINDOWS" /D "_MBCS" /Fp"Debug/SwUpdate.pch" /Yu"stdafx.h" /Fo"Debug/" /Fd"Debug/" /FD /GZ /c 
+"D:\work\MyKBMS\SVNBucket\software\SwUpdate\MyKBMS_Help.cpp"
+"D:\work\MyKBMS\SVNBucket\software\SwUpdate\SwUpdate.cpp"
+"D:\work\MyKBMS\SVNBucket\software\SwUpdate\SwUpdateDlg.cpp"
+]
+Creating command line "cl.exe @C:\Users\jkl\AppData\Local\Temp\RSPB3B9.tmp" 
+Creating temporary file "C:\Users\jkl\AppData\Local\Temp\RSPB3BA.tmp" with contents
+[
+setupapi.lib /nologo /subsystem:windows /incremental:yes /pdb:"Debug/XYKBMS_SwUpdate.pdb" /debug /machine:I386 /out:"Debug/XYKBMS_SwUpdate.exe" /pdbtype:sept 
+.\Debug\MyKBMS_Help.obj
+.\Debug\StdAfx.obj
+.\Debug\SwUpdate.obj
+.\Debug\SwUpdateDlg.obj
+.\Debug\SwUpdate.res
+]
+Creating command line "link.exe @C:\Users\jkl\AppData\Local\Temp\RSPB3BA.tmp"
+<h3>Output Window</h3>
+Compiling...
+MyKBMS_Help.cpp
+Generating Code...
+Compiling...
+SwUpdate.cpp
+SwUpdateDlg.cpp
+Generating Code...
+Linking...
+
+
+
+<h3>Results</h3>
+XYKBMS_SwUpdate.exe - 0 error(s), 0 warning(s)
+</pre>
+</body>
+</html>

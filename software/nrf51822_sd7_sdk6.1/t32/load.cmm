@@ -1,0 +1,16 @@
+
+do bsc.cmm
+
+&RESET_sp
+&RESET_pc
+
+;data.load.INTELHEX   ..\debug\s110_nrf51822_6.0.0_softdevice.hex
+data.load.auto  ..\debug\xykbms_app.axf
+
+&RESET_sp=data.long(d:0x00000000)
+&RESET_pc=data.long(d:0x00000004)
+
+;r.s r13 &RESET_sp
+;r.s pc  &RESET_pc
+
+go main

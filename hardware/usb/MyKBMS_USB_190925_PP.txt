@@ -1,0 +1,42 @@
+Designator Footprint               Mid X         Mid Y         Ref X         Ref Y         Pad X         Pad Y TB      Rotation Comment        
+
+T1_2       TESTPOINT-0.5      881.742mil       91.8mil    881.742mil       91.8mil    881.742mil       91.8mil  B          0.00                
+C4_2       0402_CAPC1005X50N    904.442mil     42.498mil    904.442mil     42.498mil    904.442mil       23.6mil  B         90.00 1uF            
+C2_2       0402_CAPC1005X50N   1226.342mil     43.102mil   1226.342mil     43.102mil   1226.342mil         62mil  B        270.00 1uF            
+U2_2       SOT-23-3_SOT95P251X93-3N   1062.942mil      492.2mil   1062.942mil      492.2mil   1108.217mil    529.602mil  B        360.00 XC6206P?       
+U1_2       LQFP48_QFP50P900X900X160-48L   1063.042mil      214.8mil   1063.042mil      214.8mil   1171.309mil     51.414mil  B        180.00 STM32F042C?    
+J1_2       USB-DF20          1062.992mil    811.024mil   1062.992mil    748.032mil   1011.811mil    748.032mil  B        270.00 PartNumber?    
+C3_2       0402_CAPC1005X50N   1162.142mil    512.602mil   1162.142mil    512.602mil   1162.142mil    493.705mil  B         90.00 1uF            
+C1_2       0402_CAPC1005X50N    998.769mil      544.2mil    998.769mil      544.2mil   1017.666mil      544.2mil  B        180.00 1uF            
+J2_2       AA01B-S040VA1     1062.992mil     293.54mil   1062.992mil     293.54mil    978.346mil    106.532mil  T         90.00 AA01B-S040     
+R1_2       0402_RESC1005X30N    917.142mil    426.398mil    917.142mil    426.398mil    917.142mil    445.295mil  B        270.00 1K             
+R2_2       0402_RESC1005X30N   1206.142mil    512.398mil   1206.142mil    512.398mil   1206.142mil      493.5mil  B         90.00 1K             
+R3_2       0402_RESC1005X30N   1188.744mil      450.9mil   1188.744mil      450.9mil   1207.642mil      450.9mil  B        180.00 1K             
+R4_2       0402_RESC1005X30N    927.942mil    521.398mil    927.942mil    521.398mil    927.942mil    540.295mil  B        270.00 1K             
+T1_1       TESTPOINT-0.5      448.671mil       91.8mil    448.671mil       91.8mil    448.671mil       91.8mil  B          0.00                
+C4_1       0402_CAPC1005X50N    471.371mil     42.498mil    471.371mil     42.498mil    471.371mil       23.6mil  B         90.00 1uF            
+C2_1       0402_CAPC1005X50N    793.271mil     43.102mil    793.271mil     43.102mil    793.271mil         62mil  B        270.00 1uF            
+U2_1       SOT-23-3_SOT95P251X93-3N    629.871mil      492.2mil    629.871mil      492.2mil    675.146mil    529.602mil  B        360.00 XC6206P?       
+U1_1       LQFP48_QFP50P900X900X160-48L    629.971mil      214.8mil    629.971mil      214.8mil    738.239mil     51.414mil  B        180.00 STM32F042C?    
+J1_1       USB-DF20           629.921mil    811.024mil    629.921mil    748.032mil     578.74mil    748.032mil  B        270.00 PartNumber?    
+C3_1       0402_CAPC1005X50N    729.071mil    512.602mil    729.071mil    512.602mil    729.071mil    493.705mil  B         90.00 1uF            
+C1_1       0402_CAPC1005X50N    565.698mil      544.2mil    565.698mil      544.2mil    584.595mil      544.2mil  B        180.00 1uF            
+J2_1       AA01B-S040VA1      629.921mil     293.54mil    629.921mil     293.54mil    545.275mil    106.532mil  T         90.00 AA01B-S040     
+R1_1       0402_RESC1005X30N    484.071mil    426.398mil    484.071mil    426.398mil    484.071mil    445.295mil  B        270.00 1K             
+R2_1       0402_RESC1005X30N    773.071mil    512.398mil    773.071mil    512.398mil    773.071mil      493.5mil  B         90.00 1K             
+R3_1       0402_RESC1005X30N    755.673mil      450.9mil    755.673mil      450.9mil    774.571mil      450.9mil  B        180.00 1K             
+R4_1       0402_RESC1005X30N    494.871mil    521.398mil    494.871mil    521.398mil    494.871mil    540.295mil  B        270.00 1K             
+T1         TESTPOINT-0.5         15.6mil       91.8mil       15.6mil       91.8mil       15.6mil       91.8mil  B          0.00                
+C4         0402_CAPC1005X50N       38.3mil     42.498mil       38.3mil     42.498mil       38.3mil       23.6mil  B         90.00 1uF            
+C2         0402_CAPC1005X50N      360.2mil     43.102mil      360.2mil     43.102mil      360.2mil         62mil  B        270.00 1uF            
+U2         SOT-23-3_SOT95P251X93-3N      196.8mil      492.2mil      196.8mil      492.2mil    242.076mil    529.602mil  B        360.00 XC6206P?       
+U1         LQFP48_QFP50P900X900X160-48L      196.9mil      214.8mil      196.9mil      214.8mil    305.168mil     51.414mil  B        180.00 STM32F042C?    
+J1         USB-DF20            196.85mil    811.024mil     196.85mil    748.032mil    145.669mil    748.032mil  B        270.00 PartNumber?    
+C3         0402_CAPC1005X50N        296mil    512.602mil        296mil    512.602mil        296mil    493.705mil  B         90.00 1uF            
+C1         0402_CAPC1005X50N    132.627mil      544.2mil    132.627mil      544.2mil    151.524mil      544.2mil  B        180.00 1uF            
+J2         AA01B-S040VA1       196.85mil     293.54mil     196.85mil     293.54mil    112.205mil    106.532mil  T         90.00 AA01B-S040     
+R1         0402_RESC1005X30N         51mil    426.398mil         51mil    426.398mil         51mil    445.295mil  B        270.00 1K             
+R2         0402_RESC1005X30N        340mil    512.398mil        340mil    512.398mil        340mil      493.5mil  B         90.00 1K             
+R3         0402_RESC1005X30N    322.602mil      450.9mil    322.602mil      450.9mil      341.5mil      450.9mil  B        180.00 1K             
+R4         0402_RESC1005X30N       61.8mil    521.398mil       61.8mil    521.398mil       61.8mil    540.295mil  B        270.00 1K             
+

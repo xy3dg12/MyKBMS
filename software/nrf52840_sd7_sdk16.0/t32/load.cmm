@@ -1,0 +1,18 @@
+
+do bsc.cmm
+
+local &RESET_sp
+local &RESET_pc
+
+;data.load.auto  ..\debug\xykbms_boot.axf /compare
+
+data.load.auto  ..\debug\xykbms_app.axf  /compare
+;data.load.b     ..\debug\xykbms_app.bin  0x00027000 /compare /noclear
+
+&RESET_sp=data.long(d:0x00000000)
+&RESET_pc=data.long(d:0x00000004)
+
+r.s r13 &RESET_sp
+r.s pc  &RESET_pc
+
+go main

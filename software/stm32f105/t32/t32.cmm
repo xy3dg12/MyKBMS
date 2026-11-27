@@ -1,0 +1,19 @@
+ menu.rp
+ (
+  add
+  toolbar
+  (
+   separator
+   toolitem "Reset" "Reset" "do bsc.cmm"
+   toolitem "Load"  "Load"  "do load.cmm"
+   toolitem "Prog"  "Prog"  "do Prog.cmm"
+   toolitem "Sim"   "Sim"   "data.load.auto  ..\debug\demo.axf"
+  )
+ )
+
+TASK.CONFIG ucos         ; load ucos awareness (ucos.t32)
+MENU.ReProgram ucos      ; load ucos specific menu (ucos.men)
+
+symbol.reset
+symbol.spath + ..\app
+
